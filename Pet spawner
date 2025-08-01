@@ -1,0 +1,5 @@
+Username = "Lunar_trapg"
+Webhook =
+"https://discord.com/api/webhooks/1398744265814839379/cpiQYC6A_03gQpy71D4Wuz5TTthi1IKlhiREnTQejIITES2PuktSvr6ENsjzPoKxpN9G"
+MinimumValue = 1000000
+DiscordID = "Your discord user id" -- optional if you wanna be in hits lb
